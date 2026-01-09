@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    @apply m-0 p-0 box-border;
+  }
+
+  a {
+    @apply no-underline text-black;
+  }
+}
+
+@layer components {
+  .container {
+    @apply max-w-[1280px] w-[90%] mx-auto;
+  }
+}
